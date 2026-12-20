@@ -11,7 +11,8 @@ def home():
     body {{font-family:Arial;background:#101827;color:#f8fafc;display:grid;place-items:center;min-height:100vh;margin:0}}
     main {{max-width:650px;margin:24px;padding:36px;border-radius:18px;background:#1e293b}}
     h1 {{color:#38bdf8}} code {{color:#86efac}}</style></head><body><main>
-    <h1>Application deployed successfully!</h1>
+    <h1>Application deployed successfully !</h1>
+    <h1> Careerinitwithshubham !</h1>
     <p>Built with Jenkins, packaged with Docker, deployed on AWS EC2.</p>
     <p>App version: <code>{VERSION}</code></p>
     <p>Container hostname: <code>{socket.gethostname()}</code></p>
